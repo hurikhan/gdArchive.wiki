@@ -1,6 +1,6 @@
 # Notebook
 
-## Thinks to try:
+## Things to try:
 
 - repository cleanup:
 ```
