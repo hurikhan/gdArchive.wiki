@@ -1,6 +1,4 @@
-# Notebook
-
-## Things to try:
+# Things to try:
 
 - repository cleanup:
 ```
